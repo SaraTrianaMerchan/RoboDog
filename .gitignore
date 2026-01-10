@@ -1,0 +1,13 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+robo/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
