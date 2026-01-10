@@ -1,5 +1,12 @@
 # Arduino & IoT Learning Journey 🤖
 
+# Arduino & IoT Learning Journey 🤖
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Status](https://img.shields.io/badge/Status-In_Progress-yellow?style=for-the-badge)
+
 **Goal:** Learn Arduino, ESP32, sensors, and IoT fundamentals over 6 months to build hardware/IoT consulting skills.
 
 **Timeline:** January 2025 - June 2025  
@@ -10,6 +17,8 @@
 - 🔄 Week 2: Buttons and digital input (in progress)
 - ⏳ Week 3: PWM and analog output
 - ⏳ Week 4: Servos and motors
+
+📋 **[View Full 6-Month Learning Plan](./LearningPath.md)**
 
 ## Skills Acquired
 - ✅ Arduino IDE setup
@@ -38,21 +47,19 @@ Build a quadruped robot dog with:
 
 ---
 ## Structure 
-arduino-iot-journey/
+ArduinoJourney/
 │
 ├── README.md                          
 ├── learning-plan.md                   
 │
-├── week-01-led-basics/
+├── week-01-basics/
 │   ├── blink/
 │   │   ├── blink.ino                  
-│   │   ├── circuit.png                
+│   │   ├── LedTest1.WEBP                
 │   │   └── README.md                  
 │   └── led-patterns/
 │       ├── patterns.ino
 │       └── README.md
-│
-├── week-02-buttons/
 │   ├── button-led/
 │   │   ├── button_led.ino
 │   │   ├── circuit.png
@@ -60,10 +67,10 @@ arduino-iot-journey/
 │   └── toggle-switch/
 │       └── ...
 │
-├── week-03-pwm/
+├── week-02-pwm/
 │   └── ...
 │
-├── week-04-servos/
+├── week-03-servos/
 │   └── ...
 │
 └── final-projects/
@@ -77,6 +84,7 @@ arduino-iot-journey/
         │   ├── servo_control.h
         │   └── wifi_config.h
         └── README.md
+
 
 
 💜 *Learning in public - Follow my journey!*
